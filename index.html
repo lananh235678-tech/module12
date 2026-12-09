@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tài liệu học tập Module 12 WLAN Concepts - lý thuyết, sơ đồ minh họa, video và bảng ghi nhớ.">
+<title>Module 12 – WLAN Concepts | Tài liệu ôn tập</title>
+<style>
+:root{--bg:#f5f7fb;--paper:#fff;--ink:#182338;--muted:#617089;--blue:#2457d6;--blue2:#eaf0ff;--teal:#0e8b83;--line:#e2e8f0;--shadow:0 10px 28px rgba(27,45,80,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.68 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#142c62,#2457d6 60%,#0e8b83);color:white;padding:42px 20px 34px}
+.hero{max-width:1180px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.78rem;font-weight:800;opacity:.8}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:12px 0}.hero p{max-width:760px;color:#e5edff;margin:12px 0 0}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.chip{border:1px solid #ffffff55;border-radius:999px;padding:5px 12px;font-size:.86rem;background:#ffffff12}
+nav{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.navinner{max-width:1180px;margin:auto;padding:10px 18px;display:flex;gap:8px;overflow:auto}.navinner a{white-space:nowrap;text-decoration:none;color:#34435e;padding:7px 11px;border-radius:9px;font-size:.9rem;font-weight:650}.navinner a:hover{background:var(--blue2);color:var(--blue)}
+.wrap{max-width:1180px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:24px}.side{align-self:start;position:sticky;top:72px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}.side strong{display:block;margin-bottom:9px}.side a{display:block;text-decoration:none;color:var(--muted);font-size:.9rem;padding:5px 0}.side a:hover{color:var(--blue)}main{min-width:0}.intro,.section,.video-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:25px;margin-bottom:20px;box-shadow:var(--shadow)}.intro{border-left:5px solid var(--teal)}h2{font-size:1.55rem;margin:0 0 16px;line-height:1.25}h3{font-size:1.12rem;margin:24px 0 8px;color:#1e3d78}h4{margin:16px 0 5px}.tag{display:inline-block;background:var(--blue2);color:var(--blue);border-radius:7px;padding:2px 8px;font-size:.78rem;font-weight:750;margin-right:6px}.lead{color:var(--muted);margin-top:-7px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.mini{background:#f8faff;border:1px solid var(--line);border-radius:13px;padding:15px}.mini b{color:#1e3d78}.mini p{margin:5px 0 0;color:var(--muted);font-size:.94rem}
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:.94rem}th,td{border:1px solid var(--line);padding:10px 11px;text-align:left;vertical-align:top}th{background:#eef3ff;color:#203d78}tr:nth-child(even) td{background:#fbfcff}.note{padding:13px 15px;border-radius:11px;background:#eef8f7;border-left:4px solid var(--teal);margin:14px 0}.warn{background:#fff7e9;border-left-color:#e4a12b}.diagram{background:#f8faff;border:1px solid var(--line);border-radius:14px;padding:14px;margin:15px 0;overflow:hidden}.diagram svg{width:100%;height:auto;display:block}.caption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:7px}.steps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.step{flex:1 1 125px;text-align:center;background:#eef3ff;border:1px solid #dce6ff;border-radius:11px;padding:12px;font-weight:700}.arrow{align-self:center;color:var(--blue);font-size:1.3rem}.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.video{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfcff}.video iframe{width:100%;aspect-ratio:16/9;border:0;display:block}.video .vtext{padding:12px 14px}.video a{color:var(--blue);font-weight:700}.memory{background:linear-gradient(135deg,#eff4ff,#eefaf8);border:1px solid #dce8f6;border-radius:14px;padding:17px;margin:14px 0}.memory ul{margin:8px 0 0;padding-left:20px}.searchbox{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:8px 0 18px}.small{font-size:.88rem;color:var(--muted)}footer{text-align:center;padding:30px 18px;color:var(--muted)}.top{position:fixed;bottom:18px;right:18px;background:var(--blue);color:white;text-decoration:none;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;box-shadow:var(--shadow)}
+@media(max-width:850px){.wrap{grid-template-columns:1fr}.side{position:static;display:none}.grid,.video-grid{grid-template-columns:1fr}.intro,.section,.video-card{padding:19px}.navinner{padding-left:12px}}
+@media print{nav,.side,.top,.searchbox{display:none!important}.wrap{display:block;margin:0}.section,.intro{box-shadow:none;break-inside:avoid}body{background:white}}
+</style>
+</head>
+<body>
+<header id="top">
+ <div class="hero">
+  <div class="eyebrow">CCNA · Switching, Routing and Wireless Essentials</div>
+  <h1>MODULE 12<br>WLAN CONCEPTS</h1>
+  <p>Tài liệu ôn tập mạng máy tính bằng tiếng Việt — lý thuyết trọng tâm, thuật ngữ tiếng Anh, sơ đồ trực quan và video minh họa.</p>
+  <div class="chips"><span class="chip">7 phần kiến thức</span><span class="chip">Sơ đồ minh họa</span><span class="chip">Video học tập</span><span class="chip">Tối ưu điện thoại</span></div>
+ </div>
+</header>
+<nav><div class="navinner">
+<a href="#wireless">1. WLAN</a><a href="#operation">2. WLAN Operation</a><a href="#capwap">3. CAPWAP</a><a href="#channel">4. Channel</a><a href="#security">5. Security</a><a href="#videos">Video</a><a href="#review">Ôn thi</a>
+</div></nav>
+<div class="wrap">
+<aside class="side">
+ <strong>📚 Mục lục nhanh</strong>
+ <a href="#wireless">1. Khái niệm WLAN</a><a href="#types">Các loại mạng không dây</a><a href="#standards">Chuẩn 802.11</a><a href="#org">Tổ chức tiêu chuẩn</a>
+ <a href="#operation">2. Hoạt động WLAN</a><a href="#topology">Ad hoc / Infrastructure</a><a href="#bss">BSS và ESS</a><a href="#frame">Khung 802.11</a><a href="#csma">CSMA/CA</a><a href="#association">Kết nối AP</a><a href="#discovery">Passive / Active</a>
+ <a href="#capwap">3. CAPWAP</a><a href="#splitmac">Split MAC</a><a href="#dtls">DTLS</a><a href="#flex">FlexConnect</a>
+ <a href="#channel">4. Quản lý kênh</a><a href="#security">5. Bảo mật WLAN</a><a href="#videos">Video</a><a href="#review">Tổng ôn</a>
+</aside>
+<main>
+<section class="intro">
+ <h2>🎯 Mục tiêu học tập</h2>
+ <p>Sau Module 12, bạn cần giải thích được cách WLAN kết nối thiết bị, cách AP giao tiếp với WLC, cách lựa chọn kênh và các cơ chế bảo mật mạng không dây.</p>
+ <input class="searchbox" id="search" placeholder="Tìm nhanh thuật ngữ: SSID, BSSID, CAPWAP, CSMA/CA..." oninput="filterTerms()">
+ <p class="small">Mẹo: dùng ô tìm kiếm để lọc các thẻ thuật ngữ bên dưới. Có thể in trang bằng chức năng Print của trình duyệt.</p>
+</section>
+
+<section class="section" id="wireless">
+ <h2>1. Khái niệm về WLAN <span class="tag">WLAN Concepts</span></h2>
+ <h3>1.1. Lợi ích của mạng không dây (Benefits of Wireless Networks)</h3>
+ <p><b>WLAN (Wireless Local Area Network)</b> là mạng cục bộ dùng sóng vô tuyến (Radio Waves) để kết nối thiết bị mà không cần dây cáp mạng.</p>
+ <div class="grid">
+  <div class="mini"><b>Di động (Mobility)</b><p>Người dùng di chuyển mà vẫn giữ kết nối mạng.</p></div>
+  <div class="mini"><b>Linh hoạt (Flexibility)</b><p>Dễ thay đổi vị trí thiết bị, nhân viên và phòng làm việc.</p></div>
+  <div class="mini"><b>Tiết kiệm chi phí (Cost Savings)</b><p>Giảm chi phí lắp đặt và đi dây mạng.</p></div>
+  <div class="mini"><b>Dễ mở rộng (Scalability)</b><p>Thuận tiện bổ sung thiết bị và mở rộng vùng phủ sóng.</p></div>
+ </div>
+ <h3 id="types">1.2. Các loại mạng không dây (Types of Wireless Networks)</h3>
+ <table><tr><th>Loại</th><th>Tên tiếng Anh</th><th>Phạm vi / công nghệ</th></tr>
+ <tr><td><b>WPAN</b></td><td>Wireless Personal Area Network</td><td>Cá nhân, tầm ngắn; Bluetooth, ZigBee.</td></tr>
+ <tr><td><b>WLAN</b></td><td>Wireless Local Area Network</td><td>Nhà, văn phòng, trường học; Wi-Fi.</td></tr>
+ <tr><td><b>WMAN</b></td><td>Wireless Metropolitan Area Network</td><td>Khu vực đô thị; WiMAX.</td></tr>
+ <tr><td><b>WWAN</b></td><td>Wireless Wide Area Network</td><td>Diện rộng; mạng di động, vệ tinh.</td></tr></table>
+ <h3 id="standards">1.3. Chuẩn WLAN và tần số vô tuyến (WLAN Standards and Radio Frequencies)</h3>
+ <div class="grid"><div class="mini"><b>2.4 GHz – UHF</b><p>Phạm vi thường xa hơn, xuyên vật cản tốt hơn nhưng dễ nhiễu. Chuẩn b/g/n/ax.</p></div><div class="mini"><b>5 GHz – SHF</b><p>Tốc độ cao, thường ít nhiễu hơn nhưng phạm vi ngắn hơn. Chuẩn a/n/ac/ax.</p></div></div>
+ <table><tr><th>Chuẩn Wi-Fi</th><th>Tần số</th><th>Tốc độ tối đa lý thuyết</th><th>Điểm nhớ</th></tr>
+ <tr><td>802.11</td><td>2.4 GHz</td><td>2 Mbps</td><td>Chuẩn gốc</td></tr><tr><td>802.11a</td><td>5 GHz</td><td>54 Mbps</td><td>Không tương thích b/g</td></tr><tr><td>802.11b</td><td>2.4 GHz</td><td>11 Mbps</td><td>Tầm phủ tốt</td></tr><tr><td>802.11g</td><td>2.4 GHz</td><td>54 Mbps</td><td>Tương thích ngược b</td></tr><tr><td>802.11n</td><td>2.4 / 5 GHz</td><td>600 Mbps</td><td>MIMO</td></tr><tr><td>802.11ac</td><td>5 GHz</td><td>1.3 Gbps</td><td>MIMO, tốc độ cao</td></tr><tr><td>802.11ax (Wi-Fi 6)</td><td>2.4 / 5 GHz</td><td>Thay đổi theo cấu hình</td><td>Hiệu quả cao, nhiều thiết bị</td></tr></table>
+ <p><b>MIMO (Multiple-Input Multiple-Output):</b> sử dụng nhiều ăng-ten phát (Transmitter) và thu (Receiver) để tăng thông lượng (Throughput). Các hệ thống phù hợp có thể hỗ trợ tối đa 8 luồng không gian.</p>
+ <h3 id="org">1.4. Tổ chức tiêu chuẩn không dây (Wireless Standards Organizations)</h3>
+ <table><tr><th>Tổ chức</th><th>Vai trò</th></tr><tr><td><b>ITU</b> – International Telecommunication Union</td><td>Quản lý phân bổ phổ tần vô tuyến và quỹ đạo vệ tinh.</td></tr><tr><td><b>IEEE</b> – Institute of Electrical and Electronics Engineers</td><td>Xây dựng tiêu chuẩn kỹ thuật như 802.11 và 802.15.</td></tr><tr><td><b>Wi-Fi Alliance</b></td><td>Kiểm thử, chứng nhận khả năng tương thích thiết bị Wi-Fi.</td></tr></table>
+ <div class="note"><b>Mẹo nhớ:</b> ITU = quản lý tần số · IEEE = xây dựng tiêu chuẩn · Wi-Fi Alliance = chứng nhận thiết bị.</div>
+</section>
+
+<section class="section" id="operation">
+ <h2>2. Hoạt động WLAN <span class="tag">WLAN Operation</span></h2>
+ <h3 id="topology">2.1. Chế độ cấu trúc mạng (802.11 Wireless Topology Modes)</h3>
+ <div class="grid"><div class="mini"><b>Ad hoc Mode</b><p>Thiết bị kết nối trực tiếp ngang hàng (Peer-to-Peer – P2P), không cần AP.</p></div><div class="mini"><b>Infrastructure Mode</b><p>Thiết bị kết nối thông qua điểm truy cập (Access Point – AP). Đây là mô hình phổ biến nhất.</p></div><div class="mini"><b>Tethering</b><p>Điện thoại chia sẻ dữ liệu di động (Cellular Data) qua điểm phát cá nhân (Personal Hotspot).</p></div></div>
+ <div class="diagram"><svg viewBox="0 0 720 210" role="img" aria-label="Sơ đồ Ad hoc và Infrastructure"><g font-family="Arial" text-anchor="middle"><text x="170" y="22" font-size="17" font-weight="bold" fill="#203d78">Ad hoc – trực tiếp</text><text x="540" y="22" font-size="17" font-weight="bold" fill="#203d78">Infrastructure – qua AP</text><g stroke="#0e8b83" stroke-width="3" fill="none"><path d="M90 100 L250 100"/><path d="M460 100 L540 55 L620 100"/><path d="M540 55 L540 150"/></g><g fill="#eaf0ff" stroke="#2457d6" stroke-width="2"><rect x="45" y="65" width="90" height="65" rx="12"/><rect x="205" y="65" width="90" height="65" rx="12"/><rect x="500" y="25" width="80" height="58" rx="12"/><rect x="420" y="130" width="80" height="58" rx="12"/><rect x="580" y="130" width="80" height="58" rx="12"/></g><g fill="#203d78" font-size="13"><text x="90" y="103">Laptop</text><text x="250" y="103">Laptop</text><text x="540" y="59">AP</text><text x="460" y="165">Client</text><text x="620" y="165">Client</text></g></g></svg><div class="caption">Ad hoc: client ↔ client. Infrastructure: client ↔ AP ↔ mạng.</div></div>
+ <h3 id="bss">2.2. BSS và ESS (Basic Service Set and Extended Service Set)</h3>
+ <p><b>BSS (Basic Service Set):</b> một AP và các máy khách kết nối tới AP đó. <b>BSA (Basic Service Area)</b> là vùng phủ sóng của BSS. <b>BSSID</b> là địa chỉ MAC định danh BSS, thường là MAC của radio AP.</p>
+ <p><b>ESS (Extended Service Set):</b> nhiều BSS kết nối qua hệ thống phân phối (Distribution System – DS), thường là Ethernet, và thường dùng chung SSID. <b>Roaming</b> là quá trình thiết bị chuyển từ AP này sang AP khác trong cùng hệ thống.</p>
+ <div class="diagram"><svg viewBox="0 0 720 235" role="img" aria-label="Sơ đồ ESS gồm hai BSS"><g font-family="Arial" text-anchor="middle"><rect x="25" y="18" width="300" height="190" rx="18" fill="#eaf0ff" stroke="#9ab4fa" stroke-width="2"/><rect x="395" y="18" width="300" height="190" rx="18" fill="#eaf8f6" stroke="#81cfc5" stroke-width="2"/><text x="175" y="42" fill="#203d78" font-weight="bold">BSS 1 / BSA 1</text><text x="545" y="42" fill="#08786f" font-weight="bold">BSS 2 / BSA 2</text><g fill="#fff" stroke="#2457d6" stroke-width="2"><rect x="125" y="70" width="100" height="45" rx="9"/><rect x="495" y="70" width="100" height="45" rx="9"/><rect x="55" y="150" width="75" height="35" rx="8"/><rect x="220" y="150" width="75" height="35" rx="8"/><rect x="425" y="150" width="75" height="35" rx="8"/><rect x="590" y="150" width="75" height="35" rx="8"/></g><g fill="#203d78" font-size="13"><text x="175" y="98">AP 1</text><text x="545" y="98">AP 2</text><text x="92" y="173">Client</text><text x="257" y="173">Client</text><text x="462" y="173">Client</text><text x="627" y="173">Client</text></g><path d="M175 115 L92 150 M175 115 L257 150 M545 115 L462 150 M545 115 L627 150" stroke="#2457d6" stroke-width="2"/><path d="M325 95 L395 95" stroke="#0e8b83" stroke-width="4" stroke-dasharray="7 5"/><text x="360" y="82" font-size="12" fill="#08786f">DS</text><text x="360" y="225" font-size="12" fill="#617089">Cùng ESS / SSID</text></g></svg><div class="caption">ESS mở rộng vùng phủ bằng nhiều BSS kết nối qua Distribution System.</div></div>
+ <div class="note"><b>Phân biệt:</b> SSID = tên mạng Wi-Fi; BSSID = định danh BSS (thường là MAC AP).</div>
+ <h3 id="frame">2.3. Cấu trúc khung 802.11 (802.11 Frame Structure)</h3>
+ <p>Khung lớp 2 gồm tiêu đề (Header), dữ liệu (Payload) và trường kiểm tra lỗi (Frame Check Sequence – FCS).</p>
+ <table><tr><th>Trường</th><th>Chức năng</th></tr><tr><td>Frame Control</td><td>Loại khung và thông tin điều khiển.</td></tr><tr><td>Duration</td><td>Thời gian dự kiến chiếm dụng kênh.</td></tr><tr><td>Address 1</td><td>Địa chỉ nhận trên liên kết vô tuyến (Receiver Address).</td></tr><tr><td>Address 2</td><td>Địa chỉ phát trên liên kết vô tuyến (Transmitter Address).</td></tr><tr><td>Address 3</td><td>Địa chỉ nguồn, đích hoặc BSSID tùy hướng truyền.</td></tr><tr><td>Address 4</td><td>Chỉ có trong một số cấu hình truyền qua nhiều AP/WDS.</td></tr><tr><td>Sequence Control</td><td>Đánh số thứ tự và hỗ trợ phân mảnh.</td></tr><tr><td>Payload / FCS</td><td>Dữ liệu / phát hiện lỗi khung.</td></tr></table>
+ <h3 id="csma">2.4. CSMA/CA – Tránh xung đột (Carrier Sense Multiple Access with Collision Avoidance)</h3>
+ <p>WLAN thường dùng môi trường chia sẻ và bán song công (Half-Duplex), vì vậy sử dụng CSMA/CA để giảm khả năng va chạm.</p>
+ <div class="steps"><div class="step">1. Lắng nghe kênh<br><small>Listen</small></div><div class="arrow">→</div><div class="step">2. RTS<br><small>Request to Send</small></div><div class="arrow">→</div><div class="step">3. CTS<br><small>Clear to Send</small></div><div class="arrow">→</div><div class="step">4. Data<br><small>Truyền dữ liệu</small></div><div class="arrow">→</div><div class="step">5. ACK<br><small>Acknowledgment</small></div></div>
+ <ul><li>Kênh bận hoặc không nhận CTS: thiết bị chờ ngẫu nhiên (Random Backoff) rồi thử lại.</li><li>Không nhận ACK: thiết bị coi khung chưa được xác nhận và có thể truyền lại.</li><li>RTS/CTS là cơ chế tùy chọn, không phải mọi khung đều phải dùng.</li></ul>
+ <div class="note"><b>Ghi nhớ:</b> CSMA/CA = tránh xung đột trong Wi-Fi; CSMA/CD = phát hiện xung đột trong Ethernet half-duplex truyền thống.</div>
+ <h3 id="association">2.5. Kết nối máy khách với AP (Wireless Client and AP Association)</h3>
+ <div class="steps"><div class="step">Khám phá AP<br><small>Discover</small></div><div class="arrow">→</div><div class="step">Xác thực<br><small>Authenticate</small></div><div class="arrow">→</div><div class="step">Liên kết<br><small>Associate</small></div></div>
+ <p>Các tham số cần phù hợp: <b>SSID</b> (tên mạng), <b>Password</b> (mật khẩu), <b>Network Mode</b> (chuẩn Wi-Fi), <b>Security Mode</b> (WPA2/WPA3...) và <b>Channel</b> (kênh).</p>
+ <h3 id="discovery">2.6. Khám phá thụ động và chủ động (Passive and Active Discover Mode)</h3>
+ <table><tr><th>Passive Mode</th><th>Active Mode</th></tr><tr><td>AP định kỳ gửi Beacon Frames.</td><td>Client gửi Probe Request.</td></tr><tr><td>Beacon chứa SSID và thông tin mạng.</td><td>AP phù hợp trả Probe Response.</td></tr><tr><td>Client lắng nghe để tìm mạng.</td><td>Client chủ động dò tìm AP.</td></tr></table>
+</section>
+
+<section class="section" id="capwap">
+ <h2>3. Hoạt động CAPWAP <span class="tag">CAPWAP Operation</span></h2>
+ <h3>3.1. Giới thiệu CAPWAP (Control and Provisioning of Wireless Access Points)</h3>
+ <p><b>CAPWAP</b> cho phép AP giao tiếp với bộ điều khiển mạng không dây (Wireless LAN Controller – WLC) qua mạng IP để quản lý tập trung.</p>
+ <div class="diagram"><svg viewBox="0 0 720 190" role="img" aria-label="AP kết nối WLC qua hai đường hầm CAPWAP"><g font-family="Arial" text-anchor="middle"><rect x="30" y="55" width="150" height="80" rx="14" fill="#eaf0ff" stroke="#2457d6" stroke-width="2"/><rect x="540" y="55" width="150" height="80" rx="14" fill="#eaf8f6" stroke="#0e8b83" stroke-width="2"/><text x="105" y="88" fill="#203d78" font-weight="bold" font-size="18">AP</text><text x="105" y="110" fill="#617089" font-size="12">Access Point</text><text x="615" y="88" fill="#08786f" font-weight="bold" font-size="18">WLC</text><text x="615" y="110" fill="#617089" font-size="12">Wireless Controller</text><path d="M180 80 L540 80" stroke="#2457d6" stroke-width="4"/><path d="M180 112 L540 112" stroke="#0e8b83" stroke-width="4"/><text x="360" y="68" fill="#203d78" font-size="14" font-weight="bold">Control · UDP 5246</text><text x="360" y="137" fill="#08786f" font-size="14" font-weight="bold">Data · UDP 5247</text><text x="360" y="175" fill="#617089" font-size="12">Hai đường hầm CAPWAP qua mạng IP</text></g></svg></div>
+ <table><tr><th>Kênh CAPWAP</th><th>Cổng UDP</th><th>Chức năng</th></tr><tr><td>Control Channel</td><td><b>5246</b></td><td>Thông điệp quản lý, điều khiển và cấu hình.</td></tr><tr><td>Data Channel</td><td><b>5247</b></td><td>Đóng gói và truyền dữ liệu người dùng.</td></tr></table>
+ <h3 id="splitmac">3.2. Kiến trúc MAC tách đôi (Split MAC Architecture)</h3>
+ <p>Chia tác vụ lớp MAC giữa AP và WLC để kết hợp xử lý nhanh tại AP với quản lý tập trung tại WLC.</p>
+ <table><tr><th>AP xử lý</th><th>WLC xử lý</th></tr><tr><td>Beacon và Probe Response</td><td>Xác thực (Authentication)</td></tr><tr><td>ACK và truyền lại (Retransmission)</td><td>Association / Re-association</td></tr><tr><td>Xếp hàng và ưu tiên QoS</td><td>Quản lý client và roaming</td></tr><tr><td>Mã hóa/giải mã MAC</td><td>Chuyển lưu lượng tới mạng có dây</td></tr></table>
+ <h3 id="dtls">3.3. Mã hóa DTLS (DTLS Encryption)</h3>
+ <p><b>DTLS (Datagram Transport Layer Security)</b> bảo vệ lưu lượng CAPWAP chạy trên UDP. Kênh điều khiển được bảo vệ bằng DTLS theo mặc định; mã hóa kênh dữ liệu thường không bật mặc định.</p>
+ <h3 id="flex">3.4. AP FlexConnect (FlexConnect APs)</h3>
+ <div class="grid"><div class="mini"><b>Connected Mode</b><p>AP liên lạc bình thường với WLC, hoạt động đầy đủ theo CAPWAP.</p></div><div class="mini"><b>Standalone Mode</b><p>Khi mất WLC, AP có thể chuyển mạch lưu lượng và xác thực cục bộ nếu đã cấu hình hỗ trợ.</p></div></div>
+</section>
+
+<section class="section" id="channel">
+ <h2>4. Quản lý kênh <span class="tag">Channel Management</span></h2>
+ <h3>4.1. Sóng vô tuyến và phân bổ kênh (Radio Waves and Channel Allocation)</h3>
+ <p>Thiết bị WLAN dùng bộ phát (Transmitter) và bộ thu (Receiver) điều chỉnh tới tần số cụ thể. Dải tần (Frequency Range) được chia thành các kênh (Channels); băng thông (Bandwidth) là độ rộng tần số của kênh.</p>
+ <p>Các kỹ thuật phổ biến: <b>DSSS</b> (Direct-Sequence Spread Spectrum), <b>FHSS</b> (Frequency-Hopping Spread Spectrum), <b>OFDM</b> (Orthogonal Frequency-Division Multiplexing).</p>
+ <h3>4.2. Băng tần 2.4 GHz và khoảng cách kênh (2.4 GHz Spectrum and Channel Spacing)</h3>
+ <ul><li>Các chuẩn 802.11b/g/n sử dụng băng tần 2.4 GHz.</li><li>Trong cách mô tả phổ biến của tài liệu học, kênh có độ rộng khoảng 22 MHz; tần số trung tâm các kênh liền kề cách nhau 5 MHz.</li><li>Do kênh rộng hơn khoảng cách giữa các kênh, các kênh gần nhau có thể chồng lấn (Overlapping Channels) và gây nhiễu (Interference).</li></ul>
+ <div class="diagram"><svg viewBox="0 0 720 190" role="img" aria-label="Minh họa kênh WiFi 2.4 GHz không chồng lấn"><g font-family="Arial"><text x="18" y="25" font-size="15" fill="#203d78" font-weight="bold">Các kênh thường chọn: 1 · 6 · 11</text><path d="M35 145 H685" stroke="#64748b" stroke-width="2"/><g fill="#2457d6" opacity=".22" stroke="#2457d6" stroke-width="2"><path d="M35 145 Q85 42 135 145Z"/><path d="M285 145 Q335 42 385 145Z"/><path d="M535 145 Q585 42 635 145Z"/></g><g fill="#203d78" font-size="14" text-anchor="middle"><text x="85" y="165">Kênh 1</text><text x="335" y="165">Kênh 6</text><text x="585" y="165">Kênh 11</text></g><g fill="#617089" font-size="11"><text x="35" y="184">Minh họa đơn giản, không theo tỷ lệ phổ tuyệt đối</text></g></g></svg><div class="caption">Kênh 1, 6 và 11 thường được dùng để hạn chế chồng lấn trong cấu hình 2.4 GHz phổ biến.</div></div>
+ <h3>4.3. Vùng phủ sóng AP (AP Coverage Area)</h3>
+ <ul><li>Vùng phủ sóng AP xấp xỉ hình tròn nhưng thực tế phụ thuộc công suất phát, anten, vật cản và môi trường.</li><li>Bố trí AP để phủ sóng đều, hạn chế vùng chết (Dead Zone).</li><li>Các vùng phủ có thể chồng lấn để hỗ trợ Roaming.</li></ul>
+</section>
+
+<section class="section" id="security">
+ <h2>5. Bảo mật WLAN <span class="tag">Secure WLANs</span></h2>
+ <h3>5.1. Các mối đe dọa (Wireless Threats)</h3>
+ <div class="grid"><div class="mini"><b>Chặn bắt dữ liệu (Data Interception)</b><p>Thu và đọc gói tin nếu dữ liệu không được mã hóa an toàn.</p></div><div class="mini"><b>Kẻ xâm nhập (Wireless Intruders)</b><p>Thiết bị hoặc người không được phép cố truy cập WLAN.</p></div><div class="mini"><b>Từ chối dịch vụ (DoS)</b><p>Làm gián đoạn kết nối do gây nhiễu hoặc cấu hình sai.</p></div><div class="mini"><b>AP giả mạo (Rogue AP)</b><p>AP trái phép cắm vào mạng doanh nghiệp, có thể bị lợi dụng để nghe lén hoặc xâm nhập.</p></div></div>
+ <p><b>Evil Twin AP:</b> AP giả mạo phát cùng SSID với AP hợp pháp để dụ người dùng kết nối. <b>MITM (Man-in-the-Middle)</b> là kiểu tấn công đứng giữa hai bên liên lạc để đọc hoặc thay đổi dữ liệu. WLC có thể hỗ trợ phát hiện và xử lý Rogue AP.</p>
+ <h3>5.2. Tính năng bảo mật ban đầu (Early Security Features)</h3>
+ <table><tr><th>Tính năng</th><th>Ý nghĩa</th><th>Hạn chế</th></tr><tr><td>Ẩn SSID (SSID Cloaking)</td><td>Không quảng bá tên mạng trong Beacon.</td><td>Không che giấu hoàn toàn; vẫn có thể bị phát hiện.</td></tr><tr><td>Lọc MAC (MAC Address Filtering)</td><td>Chỉ cho phép MAC trong danh sách.</td><td>MAC có thể bị giả mạo (MAC Spoofing).</td></tr></table>
+ <h3>5.3. Chuẩn bảo mật và mã hóa (Security and Encryption)</h3>
+ <table><tr><th>Chuẩn</th><th>Điểm cần nhớ</th></tr><tr><td><b>WEP</b></td><td>Cũ, rất yếu, không nên sử dụng.</td></tr><tr><td><b>WPA</b></td><td>Thế hệ cải tiến cũ, thường gắn với TKIP.</td></tr><tr><td><b>WPA2</b></td><td>Mạnh hơn WPA; thường sử dụng AES-CCMP.</td></tr><tr><td><b>WPA3</b></td><td>Thế hệ mới hơn, bảo mật tốt hơn.</td></tr></table>
+ <p><b>TKIP (Temporal Key Integrity Protocol):</b> cơ chế cũ, gắn với WPA. <b>AES (Advanced Encryption Standard):</b> thuật toán mã hóa mạnh, được dùng phổ biến với WPA2.</p>
+ <div class="note warn"><b>Lưu ý:</b> Thứ tự ghi nhớ cơ bản: WEP (yếu) → WPA → WPA2 → WPA3 (mới hơn). Không nên xem ẩn SSID hoặc lọc MAC là biện pháp bảo mật chính.</div>
+ <h3>5.4. Bảo mật doanh nghiệp (Enterprise Security Mode)</h3>
+ <p>Doanh nghiệp thường dùng xác thực riêng cho từng người dùng qua máy chủ <b>AAA (Authentication, Authorization, and Accounting)</b>, thường kết hợp <b>RADIUS (Remote Authentication Dial-In User Service)</b>.</p>
+ <table><tr><th>Thành phần AAA</th><th>Câu hỏi ghi nhớ</th></tr><tr><td>Authentication – Xác thực</td><td>Bạn là ai?</td></tr><tr><td>Authorization – Phân quyền</td><td>Bạn được phép làm gì?</td></tr><tr><td>Accounting – Ghi nhận</td><td>Bạn đã làm gì?</td></tr></table>
+</section>
+
+<section class="video-card" id="videos">
+ <h2>🎬 Video học Module 12</h2>
+ <p class="lead">Video tiếng Anh có thể bật phụ đề tự động (CC → Auto-translate → Vietnamese) trên YouTube.</p>
+ <div class="video-grid">
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Ugh1rCGjyGE" title="CCNA2 Module 12 WLAN Concepts" loading="lazy" allowfullscreen></iframe><div class="vtext"><b>Toàn bộ Module 12 – WLAN Concepts</b><p class="small">Video tổng quan: WLAN, Operation, CAPWAP, Channel Management và Security.</p><a href="https://www.youtube.com/watch?v=Ugh1rCGjyGE" target="_blank" rel="noopener">Mở video trên YouTube ↗</a></div></div>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MwwykXpqO-Y" title="Module 12 WLAN Concepts overview" loading="lazy" allowfullscreen></iframe><div class="vtext"><b>Module 12: WLAN Concepts</b><p class="small">Bài giảng tổng quan theo nội dung CCNA SRWE.</p><a href="https://www.youtube.com/watch?v=MwwykXpqO-Y" target="_blank" rel="noopener">Mở video trên YouTube ↗</a></div></div>
+ </div>
+ <div class="note"><b>Gợi ý học:</b> Xem video tổng quan một lượt, sau đó quay lại từng mục lý thuyết để ghi nhớ các cặp thuật ngữ và con số.</div>
+ <p class="small">Nguồn video: NetITGeeks – CCNA2 Module 12 (SRWE); Lakhvir Singh – Module 12: WLAN Concepts.</p>
+</section>
+
+<section class="section" id="review">
+ <h2>6. Tổng hợp ôn thi nhanh <span class="tag">Exam Review</span></h2>
+ <h3>6.1. Con số cần nhớ</h3>
+ <table><tr><th>Nội dung</th><th>Giá trị</th></tr><tr><td>WPAN</td><td>Khoảng 6–9 m (tùy công nghệ)</td></tr><tr><td>802.11 / a / b / g</td><td>2 / 54 / 11 / 54 Mbps</td></tr><tr><td>802.11n / ac</td><td>Tối đa lý thuyết 600 Mbps / 1.3 Gbps</td></tr><tr><td>CAPWAP Control / Data</td><td>UDP 5246 / UDP 5247</td></tr><tr><td>Kênh 2.4 GHz thường dùng</td><td>1, 6, 11</td></tr><tr><td>Roaming overlap</td><td>Khoảng 10–15% theo tài liệu học</td></tr></table>
+ <h3>6.2. Các cặp dễ nhầm</h3>
+ <table><tr><th>Thuật ngữ</th><th>Nhớ nhanh</th></tr><tr><td>SSID / BSSID</td><td>Tên mạng / MAC định danh BSS</td></tr><tr><td>BSS / ESS</td><td>Một AP / Nhiều BSS liên kết</td></tr><tr><td>Ad hoc / Infrastructure</td><td>Không AP / Có AP</td></tr><tr><td>Passive / Active</td><td>AP gửi Beacon / Client gửi Probe Request</td></tr><tr><td>RTS / CTS / ACK</td><td>Yêu cầu gửi / Cho phép gửi / Xác nhận</td></tr><tr><td>AP / WLC</td><td>Phục vụ truy cập / Quản lý tập trung</td></tr><tr><td>Rogue AP / Evil Twin</td><td>AP trái phép / AP giả mạo trùng SSID</td></tr></table>
+ <div class="memory"><b>Ghi nhớ trong 30 giây</b><ul><li>2.4 GHz: phủ xa, xuyên vật cản tốt hơn, dễ nhiễu.</li><li>5 GHz: tốc độ cao, thường ít nhiễu hơn.</li><li>BSS = một AP; ESS = nhiều BSS.</li><li>CSMA/CA = nghe → RTS → CTS → Data → ACK.</li><li>CAPWAP: 5246 Control, 5247 Data.</li><li>AP xử lý tác vụ thời gian thực; WLC quản lý tập trung.</li><li>WEP yếu; WPA2/AES mạnh hơn; WPA3 mới hơn.</li><li>AAA = Authentication, Authorization, Accounting.</li></ul></div>
+ <h3>6.3. Tự kiểm tra nhanh</h3>
+ <div class="mini"><p><b>1.</b> Cổng UDP của CAPWAP Control là?</p><label><input type="radio" name="q1" value="a"> 5247</label><br><label><input type="radio" name="q1" value="b"> 5246</label><br><label><input type="radio" name="q1" value="c"> 443</label><p id="a1" class="small"></p></div>
+ <div class="mini"><p><b>2.</b> Ở chế độ Passive, AP gửi loại khung nào?</p><label><input type="radio" name="q2" value="a"> Probe Request</label><br><label><input type="radio" name="q2" value="b"> ACK</label><br><label><input type="radio" name="q2" value="c"> Beacon</label><p id="a2" class="small"></p></div>
+ <div class="mini"><p><b>3.</b> Chuẩn nào mới hơn trong WPA2 và WPA3?</p><label><input type="radio" name="q3" value="a"> WPA3</label><br><label><input type="radio" name="q3" value="b"> WPA2</label><br><label><input type="radio" name="q3" value="c"> WEP</label><p id="a3" class="small"></p></div>
+ <button onclick="checkQuiz()" style="border:0;background:#2457d6;color:white;border-radius:9px;padding:10px 17px;font-weight:700;cursor:pointer">Kiểm tra đáp án</button>
+</section>
+<section class="intro">
+ <h2>📌 Kết thúc Module 12</h2>
+ <p>Hãy học theo thứ tự: <b>Khái niệm WLAN → Hoạt động WLAN → CAPWAP → Quản lý kênh → Bảo mật WLAN</b>. Ưu tiên thuộc bảng chuẩn 802.11, BSS/ESS, quy trình CSMA/CA, cổng CAPWAP và các chuẩn bảo mật.</p>
+ <p class="small">Tài liệu được biên soạn lại để phục vụ học tập từ nội dung Module 12 bạn cung cấp. Video bên ngoài thuộc quyền sở hữu của kênh đăng tải.</p>
+</section>
+</main></div>
+<footer>MODULE 12 · WLAN CONCEPTS · Tài liệu ôn tập mạng máy tính</footer>
+<a class="top" href="#top" aria-label="Lên đầu trang">↑</a>
+<script>
+function filterTerms(){const q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('main .section,main .mini,main tr').forEach(el=>{if(!q){el.style.display='';return;}const hit=el.innerText.toLowerCase().includes(q);el.style.display=hit?'':'none';});}
+function checkQuiz(){const answers={q1:['b','a1','Đúng! Control Channel dùng UDP 5246.','Chưa đúng. Đáp án: 5246.'],q2:['c','a2','Chính xác! AP gửi Beacon Frames.','Chưa đúng. Đáp án: Beacon.'],q3:['a','a3','Đúng! WPA3 là chuẩn mới hơn WPA2.','Chưa đúng. Đáp án: WPA3.']};for(const [q,[correct,id,yes,no]] of Object.entries(answers)){const chosen=document.querySelector('input[name="'+q+'"]:checked');document.getElementById(id).textContent=chosen?(chosen.value===correct?yes:no):'Bạn chưa chọn đáp án.';}}
+</script>
+</body></html>
